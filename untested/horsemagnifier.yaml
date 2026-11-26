@@ -1,0 +1,14 @@
+﻿name: blitzashHorse
+description: untested
+
+game: Horse Magnifier
+Horse Magnifier:
+  progression_balancing: normal
+  accessibility: minimal
+  deathlink: jumpscare_trap
+  perfect_accuracy: false
+  horse_amount: 20
+  goal_requirement: 75
+  starting_lens: random
+  trap_percentage: 10
+  grenade_percentage: 10

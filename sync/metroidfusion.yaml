@@ -10,10 +10,18 @@ Metroid Fusion:
   accessibility: full
   allow_collecting_from: false # MWGG
   death_link: false
+
+  ################
+  # Main Options #
+  ################
   GameMode: custom
   InfantMetroidsInPool: 6
   InfantMetroidsRequired: 6
   InfantMetroidLocations: anywhere
+
+  #################
+  # Logic Options #
+  #################
   EarlyProgression: advanced
   SectorTubeShuffle: false
   ElevatorShuffle: none
@@ -32,14 +40,30 @@ Metroid Fusion:
   StartingLocation: docking_bay
   StartingMajorUpgrades: random-range-0-1
   StartingEnergyTanks: 0
+  FillerItems:
+    - Missile Tank
+    - Power Bomb Tank
   OpenSectorElevators: random
   SectorNavigationRoomHintLocks: true
-  PaletteRandomization:
-    false: 48
-    true: 2
+
+  #################
+  # Minor Options #
+  #################
+  PaletteRandomization: 
+    false: 40
+    true: 10
+  AlternateHealthHudLayout: false
   EnableHints: true
   RevealHiddenBlocks: true
   FastDoorTransitions: true
+  InstantMorph: true
+  SecondaryWeaponToggle: false
+  NerfGeronWeaknesses: false
+  MusicRando:
+    vanilla: 35 
+    type: 10
+    full: 5
+  MajorJingles: true
   MissileDataAmmo: 10
   MissileTankAmmo: 5
   PowerBombDataAmmo: 10

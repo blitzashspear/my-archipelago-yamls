@@ -6,7 +6,5 @@ game: n-Puzzle
 n-Puzzle:
   progression_balancing: disabled
   accessibility: full
-  size:
-    3x3: 30 
-    4x4: 20
+  size: 4x4
   death_link: false

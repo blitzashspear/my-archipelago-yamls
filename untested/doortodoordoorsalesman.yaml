@@ -1,0 +1,9 @@
+name: blitzashDoors
+description: untested
+# Archipelago Game Jam 1 (May 22nd 2026)
+
+game: Door to Door Door Salesman
+Door to Door Door Salesman:
+  progression_balancing: 50
+  accessibility: full
+  death_link: false

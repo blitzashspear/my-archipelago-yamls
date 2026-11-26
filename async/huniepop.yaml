@@ -21,13 +21,18 @@ Hunie Pop:
   number_of_starting_girls: 2
   randomize_girl_gifts: full
   randomize_girl_trait: true
+  disable_girl_questions: false
+  disable_girl_gifts: false
   progressive_dates: true
   puzzle_moves: 20
   puzzle_affection_base: 200
   puzzle_affection_add: 100
   number_shop_items: 0
   exclude_shop_items: 20
+  progressive_shop: true
+  progressive_shop_amount: 10
   shop_item_cost: single-1000
   shop_gift_cost: single-500
   shop_date_gift_cost: single-500
   hunie_gift_cost: single-5000
+  hunie_to_money: 2

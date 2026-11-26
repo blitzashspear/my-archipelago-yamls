@@ -1,0 +1,10 @@
+﻿name: blitzashBallz
+description: untested
+# Archipelago Game Jam 1 (May 22nd 2026)
+
+game: Archipelaballs
+Archipelaballs:
+  progression_balancing: normal
+  accessibility: full
+  target_score: 250
+  death_link: false

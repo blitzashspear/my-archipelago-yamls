@@ -1,0 +1,67 @@
+﻿name: blitzashFNAF
+description: needs to cook more
+
+game: Five Nights at Freddy's Pentalogy
+Five Nights at Freddy's Pentalogy:
+  ################
+  # Game Options # 
+  ################
+  progression_balancing: normal
+  accessibility: full
+
+  ###################
+  # General Options #
+  ###################
+  death_link: true
+  dl_amnesty: 10
+  rand_games:
+    - FNaF 1
+    - FNaF 2
+    - FNaF 3
+    - FNaF 4
+  global_nights: false
+  faztoken_weight: 0
+  joke_filler: true
+
+  ##################
+  # FNaF 1 Options #
+  ##################
+  fnaf1_goal: main_nights
+  fnaf1_sanities:
+    - Hoursanity
+    - Camerasanity
+    - Randomized extras
+  fnaf1_rand_sys: true
+
+  ##################
+  # FNaF 2 Options #
+  ##################
+  fnaf2_goal: main_nights
+  fnaf2_sanities:
+    - Hoursanity
+    - Camerasanity
+    - Randomized extras
+  fnaf2_rand_sys: true
+
+  ##################
+  # FNaF 3 Options #
+  ##################
+  fnaf3_goal: main_nights
+  fnaf3_sanities:
+    - Hoursanity
+    - Camerasanity
+  fnaf3_rand_sys: true
+  good_ending: false
+
+  ##################
+  # FNaF 4 Options #
+  ##################
+  fnaf4_goal: main_nights
+  fnaf4_sanities:
+    - Hoursanity
+  fnaf4_rand_sys: true
+
+  ###################
+  # FNaF SL Options #
+  ###################
+  fnafsl_goal: none

@@ -5,7 +5,8 @@ game: Johnny Upgrade
 Johnny Upgrade:
   progression_balancing: normal
   accessibility: full
-  coinsanity: false
+  coinsanity: true
+  coin_group_unlocks: true
   enemysanity: true
   damage_boosts_in_logic: true
   recoil_boosts_in_logic: false

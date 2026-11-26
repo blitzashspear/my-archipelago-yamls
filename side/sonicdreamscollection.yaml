@@ -1,13 +1,13 @@
 ﻿name: blitzashSDC
-description: sync viable
+description: side game
 
 game: Sonic Dreams Collection
 Sonic Dreams Collection:
-  progression_balancing: disabled
+  progression_balancing: 25
   accessibility: full
   mrs_full_story: true
   smm_sanity: true
   smm_eggysanity: true
   eo_eggysanity: false
-  ascensions_to_goal: 10
+  ascensions_to_goal: 5
   junk_percentage: 50
