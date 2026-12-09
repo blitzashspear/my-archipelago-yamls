@@ -10,7 +10,7 @@ Twiddly Gems:
   ap_gem_odds: 50
   inventory_items: 20
   progressive_levels: true
-  spare_unlocks: 20 # 15 + 3 xtra
+  spare_unlocks: 20 # 3
   exclude_gold_and_silver: true
   trap_percent: 0
   inventory_item_chance:

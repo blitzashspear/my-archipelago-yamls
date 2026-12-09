@@ -10,7 +10,7 @@ Minecraft Dig:
 
   bee_trap_weight: 5
   creeper_trap_weight: 5
-  sand_rain_weight: 5
+  sand_rain_weight: 0
   spawn_wither_weight: 1
   goon_squad_weight: 5
   fish_fountain_weight: 2

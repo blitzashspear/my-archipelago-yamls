@@ -1,0 +1,20 @@
+﻿name: blitzashXY
+description: async only
+
+game: Manual_PokemonXY_Snifit
+Manual_PokemonXY_Snifit:
+  progression_balancing: disabled
+  accessibility: minimal
+  game_version: x
+  hidden_items: true
+  npc_items: true
+  dowsing_machine: true
+  early_fly: false
+  berry_trees: false
+  shop_tms: false
+  mega_evolutions: stones_only
+  early_mega: false
+  roller_skates: false
+  skate_tricks: true
+  backgroundsanity: off
+  goal: become chamion

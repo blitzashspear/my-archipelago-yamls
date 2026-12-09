@@ -8,3 +8,4 @@ n-Puzzle:
   accessibility: full
   size: 4x4
   death_link: false
+  goal_puzzle: normal

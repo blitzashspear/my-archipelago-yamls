@@ -1,0 +1,25 @@
+﻿name: blitzashJetpack
+description: untested
+
+game: Build a Jetpack
+Build a Jetpack:
+  ################
+  # Game Options #
+  ################
+  progression_balancing: normal
+  accessibility: minimal
+  death_link: false
+
+  #######################
+  # Items and Locations #
+  #######################
+  fishsanity: true
+  extra_upgrades: false
+  trap_chance: 0
+  gold_statue: location_requirement
+
+  ###############
+  # Game Tweaks #
+  ###############
+  harsh_pressure: true
+  nerf_sky_fish: false

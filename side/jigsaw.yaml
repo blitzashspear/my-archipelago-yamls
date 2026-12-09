@@ -36,7 +36,7 @@ Jigsaw:
   # Optional options: piece order #
   #################################
   piece_order_type: random
-  strictness_piece_order_type: 75
+  strictness_piece_order_type: 50
   piece_order: random_order
   strictness_piece_order: 100
   starting_fake_pieces: 0

@@ -1,17 +1,18 @@
-﻿name: blitzashFNAF
-description: needs to cook more
+﻿name: blitzashFNAF1234
+description: async only
 
 game: Five Nights at Freddy's Pentalogy
 Five Nights at Freddy's Pentalogy:
   ################
   # Game Options # 
   ################
-  progression_balancing: normal
+  progression_balancing: disabled
   accessibility: full
 
   ###################
   # General Options #
   ###################
+  logic_difficulty: loose
   death_link: true
   dl_amnesty: 10
   rand_games:
@@ -32,6 +33,7 @@ Five Nights at Freddy's Pentalogy:
     - Camerasanity
     - Randomized extras
   fnaf1_rand_sys: true
+  fnaf1_packs: []
 
   ##################
   # FNaF 2 Options #
@@ -42,6 +44,7 @@ Five Nights at Freddy's Pentalogy:
     - Camerasanity
     - Randomized extras
   fnaf2_rand_sys: true
+  fnaf2_packs: []
 
   ##################
   # FNaF 3 Options #
@@ -52,6 +55,7 @@ Five Nights at Freddy's Pentalogy:
     - Camerasanity
   fnaf3_rand_sys: true
   good_ending: false
+  fnaf3_packs: []
 
   ##################
   # FNaF 4 Options #
@@ -60,6 +64,7 @@ Five Nights at Freddy's Pentalogy:
   fnaf4_sanities:
     - Hoursanity
   fnaf4_rand_sys: true
+  fnaf4_packs: []
 
   ###################
   # FNaF SL Options #

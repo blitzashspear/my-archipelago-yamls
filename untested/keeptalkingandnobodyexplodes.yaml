@@ -1,0 +1,13 @@
+﻿name: blitzash5BigBoom
+description: async only
+
+game: Keep Talking and Nobody Explodes
+Keep Talking and Nobody Explodes:
+  progression_balancing: disabled
+  accessibility: full
+  random_rule_seed: true
+  rule_seed: 1
+  adventure_mode: vanilla_vanguard
+  hardlock_modules: false
+  ohko_mode: false
+  death_link: false

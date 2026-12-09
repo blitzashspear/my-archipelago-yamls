@@ -1,0 +1,74 @@
+﻿name: blitzashWhite2
+description: async only
+
+game: Pokemon Black 2 and White 2
+Pokemon Black 2 and White 2:
+  progression_balancing: disabled
+  accessibility: full
+
+  #########################
+  # Goal and game version #
+  #########################
+  version: white2
+  goal:
+    - champion
+    - top_trainers
+
+  exclude_postgame_checks: false
+  top_trainers_required: 6
+  top_trainers_allowed:
+    - alder
+    - benga
+    - colress
+    - cynthia
+    - ghetsis
+    - n
+
+  #############################
+  # Location checks and logic #
+  #############################
+  shuffle_badges: true
+  hidden_items: true
+  habitat_list_checks: false
+  trainersanity: true
+  flash_logic: true
+  dowsing_machine_logic: logically_required
+
+  #####################################
+  # Character and intro customisation #
+  #####################################
+  trainer_name: BLITZ
+  rival_name: POOP
+  skip_intro: true
+  skip_intro_gender: random
+
+  ######################################
+  # Quality of life and engine patches #
+  ######################################
+  auto_run: true
+  bike_everywhere: true
+  blind_trainers: true
+  check_log_filter: progression
+  exp_multiplier: 10
+  fast_fishing: true
+  guaranteed_catch: true
+  guaranteed_escape: true
+  hold_a_turbo: true
+  instant_text: true
+  fast_hatch: true
+  infinite_rare_candies: false
+  infinite_repels: true
+  tmhm_fully_compatible: false
+  remove_surf_bike_music: true
+  max_friendship: true
+  battle_scene: off
+  battle_style: set
+
+  ##################
+  # Cutscene skips #
+  ##################
+  living_room_starter: true
+  skip_pwt: true
+  skip_catching_tutorial: true
+  skip_join_avenue: true
+  skip_cinematic_movies: true

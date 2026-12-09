@@ -18,7 +18,7 @@ Pokemon HeartGold and SoulSilver:
   # Item Shuffles #
   #################
   overworlds: true
-  hiddens: true
+  hiddens: false
   npc_gifts: true
   key_items: true
   hms: true
@@ -46,7 +46,6 @@ Pokemon HeartGold and SoulSilver:
   # Logic Tweaks #
   ################
   visibility_hm_logic: true
-  dowsing_machine_logic: true
 
   ############
   # Starters #
@@ -101,7 +100,7 @@ Pokemon HeartGold and SoulSilver:
     battle_scene: off
     battle_style: set
     button_mode: normal
-    received_items_notification: jingle
+    received_items_notification: none
     sound: stereo
     text_frame: random
     text_speed: fast
@@ -115,7 +114,7 @@ Pokemon HeartGold and SoulSilver:
   always_catch: true
   guaranteed_escape: true
   talk_trainers_without_fight: false
-  exp_multiplier: 100
+  exp_multiplier: 50
   master_repel: true
   item_notifications_mask:
     - progression
@@ -129,3 +128,9 @@ Pokemon HeartGold and SoulSilver:
   start_inventory_from_pool:
     Master Repel: 1
     Bicycle: 1
+  exclude_locations:
+    - Route 25 Cottage - Item from Bill's Grandfather for Showing Growlithe (HeartGold) or Vulpix (SoulSilver)
+    - Route 25 Cottage - Item from Bill's Grandfather for Showing Jigglypuff (HeartGold) or Lickitung (SoulSilver)
+    - Route 25 Cottage - Item from Bill's Grandfather for Showing Marill (HeartGold) or Staryu (SoulSilver)
+    - Route 25 Cottage - Item from Bill's Grandfather for Showing Oddish
+    - Route 25 Cottage - Item from Bill's Grandfather for Showing Pichu

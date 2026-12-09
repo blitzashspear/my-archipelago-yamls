@@ -10,7 +10,7 @@ Cowtastic Cafe:
     - Milk
   drinks_per_check: 3
   checks_per_ingredient: 4
-  shop_locations: 10
+  shop_locations: 20
   extra_candy: 1
   milk_flow: 5
   shop_base_price: 50

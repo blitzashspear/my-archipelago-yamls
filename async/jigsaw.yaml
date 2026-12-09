@@ -27,18 +27,18 @@ Jigsaw:
   # Optional options: extra pieces, items and checks #
   ####################################################
   percentage_of_extra_pieces: 15
-  number_of_piece_bundles: 50
-  minimum_number_of_pieces_per_bundle: 50
-  add_fillers: true
+  number_of_piece_bundles: 100
+  minimum_number_of_pieces_per_bundle: 25
+  add_fillers: false
   percentage_fillers_itempool: 0
   checks_out_of_logic: 0
 
   #################################
   # Optional options: piece order #
   #################################
-  piece_order_type: random
+  piece_order_type: corners_edges_normal
   strictness_piece_order_type: 50
-  piece_order: corners_edges_normal
+  piece_order: random_order
   strictness_piece_order: 100
   starting_fake_pieces: 0
   number_of_fake_piece_bundles: 0
