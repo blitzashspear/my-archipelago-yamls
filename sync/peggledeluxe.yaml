@@ -84,10 +84,10 @@ Peggle Deluxe:
     9-5 Twisted Sisters: true
     10-1 Spin Cycle: true
     10-2 The Dude Abides: true
-    10-3 When Pigs Fly: true
     10-4 Yang, Yin: true
     10-5 Zen Frog: true
-    # adios world 11
+
+    10-3 When Pigs Fly: false
     11-1 Paw Reader: false
     11-2 End of Time: false
     11-3 Billions & Billions: false

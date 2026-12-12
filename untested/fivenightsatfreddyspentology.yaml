@@ -1,4 +1,4 @@
-﻿name: blitzashFNAF1234
+name: blitzashFNAF1234
 description: async only
 
 game: Five Nights at Freddy's Pentalogy
@@ -16,12 +16,12 @@ Five Nights at Freddy's Pentalogy:
   death_link: true
   dl_amnesty: 10
   rand_games:
-    - FNaF 1
-    - FNaF 2
-    - FNaF 3
-    - FNaF 4
+  - FNaF1
+  - FNaF2
+  - FNaF3
+  - FNaF4
   global_nights: false
-  faztoken_weight: 0
+  faztoken_weight: 10
   joke_filler: true
 
   ##################
